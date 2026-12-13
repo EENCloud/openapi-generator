@@ -173,7 +173,7 @@ for this project used jakarta.validation-api -->
     <dependency>
       <groupId>com.sun.xml.bind</groupId>
       <artifactId>jaxb-impl</artifactId>
-      <version>2.3.3</version>
+      <version>3.0.0</version>
       <scope>runtime</scope>
     </dependency>
     <!-- Bean Validation API support -->
